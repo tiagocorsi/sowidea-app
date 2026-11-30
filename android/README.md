@@ -1,5 +1,6 @@
 ## Android
 
+- [1.64.0.128-4bb59e5](1.64.0.128-4bb59e5/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.64.0.128-4bb59e5/SOWIDEA-1.64.0.128-4bb59e5.apk)
 - [1.63.3.127-7ce13a4](1.63.3.127-7ce13a4/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.63.3.127-7ce13a4/SOWIDEA-1.63.3.127-7ce13a4.apk)
 - [1.63.2.126-f1b6d75](1.63.2.126-f1b6d75/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.63.2.126-f1b6d75/SOWIDEA-1.63.2.126-f1b6d75.apk)
 - [1.63.1.125-f65c7e6](1.63.1.125-f65c7e6/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.63.1.125-f65c7e6/SOWIDEA-1.63.1.125-f65c7e6.apk)
