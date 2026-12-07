@@ -7,12 +7,13 @@ android/<versão>/SOWIDEA-<versão>.apk
 ios/<versão>/        (em breve)
 ```
 
-**[Baixar o APK mais recente (1.66.0.130-9adbe89)](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.66.0.130-9adbe89/SOWIDEA-1.66.0.130-9adbe89.apk)**
+**[Baixar o APK mais recente (1.67.0.131-a1350b2)](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.67.0.131-a1350b2/SOWIDEA-1.67.0.131-a1350b2.apk)**
 
 Todas as versões também estão em [Releases](https://github.com/tiagocorsi/sowidea-app/releases).
 
 ## Android
 
+- [1.67.0.131-a1350b2](android/1.67.0.131-a1350b2/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.67.0.131-a1350b2/SOWIDEA-1.67.0.131-a1350b2.apk)
 - [1.66.0.130-9adbe89](android/1.66.0.130-9adbe89/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.66.0.130-9adbe89/SOWIDEA-1.66.0.130-9adbe89.apk)
 - [1.65.0.129-16565bb](android/1.65.0.129-16565bb/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.65.0.129-16565bb/SOWIDEA-1.65.0.129-16565bb.apk)
 - [1.64.0.128-4bb59e5](android/1.64.0.128-4bb59e5/) · [baixar](https://github.com/tiagocorsi/sowidea-app/releases/download/android-v1.64.0.128-4bb59e5/SOWIDEA-1.64.0.128-4bb59e5.apk)
